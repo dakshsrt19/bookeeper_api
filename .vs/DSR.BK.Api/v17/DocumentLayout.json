@@ -1,0 +1,311 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Projects\\Book Keeper\\bookeeper_api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE04F7C-C468-4018-ABD3-E99E42479FC2}|DSR.BK.Api\\DSR.BK.Api.csproj|e:\\projects\\book keeper\\bookeeper_api\\dsr.bk.api\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEE04F7C-C468-4018-ABD3-E99E42479FC2}|DSR.BK.Api\\DSR.BK.Api.csproj|solutionrelative:dsr.bk.api\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE04F7C-C468-4018-ABD3-E99E42479FC2}|DSR.BK.Api\\DSR.BK.Api.csproj|e:\\projects\\book keeper\\bookeeper_api\\dsr.bk.api\\models\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEE04F7C-C468-4018-ABD3-E99E42479FC2}|DSR.BK.Api\\DSR.BK.Api.csproj|solutionrelative:dsr.bk.api\\models\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE04F7C-C468-4018-ABD3-E99E42479FC2}|DSR.BK.Api\\DSR.BK.Api.csproj|e:\\projects\\book keeper\\bookeeper_api\\dsr.bk.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEE04F7C-C468-4018-ABD3-E99E42479FC2}|DSR.BK.Api\\DSR.BK.Api.csproj|solutionrelative:dsr.bk.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE04F7C-C468-4018-ABD3-E99E42479FC2}|DSR.BK.Api\\DSR.BK.Api.csproj|e:\\projects\\book keeper\\bookeeper_api\\dsr.bk.api\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEE04F7C-C468-4018-ABD3-E99E42479FC2}|DSR.BK.Api\\DSR.BK.Api.csproj|solutionrelative:dsr.bk.api\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F5BBC43-50B4-40C0-93DD-E29CAAD473D3}|DSR.BK.Domain\\DSR.BK.Domain.csproj|e:\\projects\\book keeper\\bookeeper_api\\dsr.bk.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F5BBC43-50B4-40C0-93DD-E29CAAD473D3}|DSR.BK.Domain\\DSR.BK.Domain.csproj|solutionrelative:dsr.bk.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F60E085-2C52-4BB6-B5EB-AB2322FDECA0}|DSR.BK.App\\DSR.BK.App.csproj|e:\\projects\\book keeper\\bookeeper_api\\dsr.bk.app\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F60E085-2C52-4BB6-B5EB-AB2322FDECA0}|DSR.BK.App\\DSR.BK.App.csproj|solutionrelative:dsr.bk.app\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE04F7C-C468-4018-ABD3-E99E42479FC2}|DSR.BK.Api\\DSR.BK.Api.csproj|e:\\projects\\book keeper\\bookeeper_api\\dsr.bk.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DEE04F7C-C468-4018-ABD3-E99E42479FC2}|DSR.BK.Api\\DSR.BK.Api.csproj|solutionrelative:dsr.bk.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE04F7C-C468-4018-ABD3-E99E42479FC2}|DSR.BK.Api\\DSR.BK.Api.csproj|e:\\projects\\book keeper\\bookeeper_api\\dsr.bk.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEE04F7C-C468-4018-ABD3-E99E42479FC2}|DSR.BK.Api\\DSR.BK.Api.csproj|solutionrelative:dsr.bk.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE04F7C-C468-4018-ABD3-E99E42479FC2}|DSR.BK.Api\\DSR.BK.Api.csproj|e:\\projects\\book keeper\\bookeeper_api\\dsr.bk.api\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEE04F7C-C468-4018-ABD3-E99E42479FC2}|DSR.BK.Api\\DSR.BK.Api.csproj|solutionrelative:dsr.bk.api\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB9623D2-C708-433F-AC08-4518240CA2D9}|DSR.BK.Infra\\DSR.BK.Infra.csproj|e:\\projects\\book keeper\\bookeeper_api\\dsr.bk.infra\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB9623D2-C708-433F-AC08-4518240CA2D9}|DSR.BK.Infra\\DSR.BK.Infra.csproj|solutionrelative:dsr.bk.infra\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB9623D2-C708-433F-AC08-4518240CA2D9}|DSR.BK.Infra\\DSR.BK.Infra.csproj|e:\\projects\\book keeper\\bookeeper_api\\dsr.bk.infra\\repos\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB9623D2-C708-433F-AC08-4518240CA2D9}|DSR.BK.Infra\\DSR.BK.Infra.csproj|solutionrelative:dsr.bk.infra\\repos\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F60E085-2C52-4BB6-B5EB-AB2322FDECA0}|DSR.BK.App\\DSR.BK.App.csproj|e:\\projects\\book keeper\\bookeeper_api\\dsr.bk.app\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F60E085-2C52-4BB6-B5EB-AB2322FDECA0}|DSR.BK.App\\DSR.BK.App.csproj|solutionrelative:dsr.bk.app\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F60E085-2C52-4BB6-B5EB-AB2322FDECA0}|DSR.BK.App\\DSR.BK.App.csproj|e:\\projects\\book keeper\\bookeeper_api\\dsr.bk.app\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F60E085-2C52-4BB6-B5EB-AB2322FDECA0}|DSR.BK.App\\DSR.BK.App.csproj|solutionrelative:dsr.bk.app\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F60E085-2C52-4BB6-B5EB-AB2322FDECA0}|DSR.BK.App\\DSR.BK.App.csproj|e:\\projects\\book keeper\\bookeeper_api\\dsr.bk.app\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F60E085-2C52-4BB6-B5EB-AB2322FDECA0}|DSR.BK.App\\DSR.BK.App.csproj|solutionrelative:dsr.bk.app\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F60E085-2C52-4BB6-B5EB-AB2322FDECA0}|DSR.BK.App\\DSR.BK.App.csproj|e:\\projects\\book keeper\\bookeeper_api\\dsr.bk.app\\interfaces\\iapprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F60E085-2C52-4BB6-B5EB-AB2322FDECA0}|DSR.BK.App\\DSR.BK.App.csproj|solutionrelative:dsr.bk.app\\interfaces\\iapprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB9623D2-C708-433F-AC08-4518240CA2D9}|DSR.BK.Infra\\DSR.BK.Infra.csproj|e:\\projects\\book keeper\\bookeeper_api\\dsr.bk.infra\\repos\\apprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB9623D2-C708-433F-AC08-4518240CA2D9}|DSR.BK.Infra\\DSR.BK.Infra.csproj|solutionrelative:dsr.bk.infra\\repos\\apprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F5BBC43-50B4-40C0-93DD-E29CAAD473D3}|DSR.BK.Domain\\DSR.BK.Domain.csproj|e:\\projects\\book keeper\\bookeeper_api\\dsr.bk.domain\\entities\\usertype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F5BBC43-50B4-40C0-93DD-E29CAAD473D3}|DSR.BK.Domain\\DSR.BK.Domain.csproj|solutionrelative:dsr.bk.domain\\entities\\usertype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE04F7C-C468-4018-ABD3-E99E42479FC2}|DSR.BK.Api\\DSR.BK.Api.csproj|e:\\projects\\book keeper\\bookeeper_api\\dsr.bk.api\\models\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEE04F7C-C468-4018-ABD3-E99E42479FC2}|DSR.BK.Api\\DSR.BK.Api.csproj|solutionrelative:dsr.bk.api\\models\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.Api\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "DSR.BK.Api\\Controllers\\UserController.cs",
+              "ToolTip": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.Api\\Controllers\\UserController.cs",
+              "RelativeToolTip": "DSR.BK.Api\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAowLIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T12:27:23.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.Api\\Program.cs",
+              "RelativeDocumentMoniker": "DSR.BK.Api\\Program.cs",
+              "ToolTip": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.Api\\Program.cs",
+              "RelativeToolTip": "DSR.BK.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T06:35:22.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.App\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "DSR.BK.App\\Services\\UserService.cs",
+              "ToolTip": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.App\\Services\\UserService.cs",
+              "RelativeToolTip": "DSR.BK.App\\Services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T07:33:10.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.Api\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "DSR.BK.Api\\MappingProfile.cs",
+              "ToolTip": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.Api\\MappingProfile.cs",
+              "RelativeToolTip": "DSR.BK.Api\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T07:06:32.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "DSR.BK.Api\\appsettings.json",
+              "ToolTip": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.Api\\appsettings.json",
+              "RelativeToolTip": "DSR.BK.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-05T07:42:30.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.cs",
+              "DocumentMoniker": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.Api\\Models\\Login.cs",
+              "RelativeDocumentMoniker": "DSR.BK.Api\\Models\\Login.cs",
+              "ToolTip": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.Api\\Models\\Login.cs",
+              "RelativeToolTip": "DSR.BK.Api\\Models\\Login.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T06:47:17.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.Api\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "DSR.BK.Api\\Controllers\\LoginController.cs",
+              "ToolTip": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.Api\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "DSR.BK.Api\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAcwBcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T07:57:46.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.Infra\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "DSR.BK.Infra\\Data\\AppDbContext.cs",
+              "ToolTip": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.Infra\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "DSR.BK.Infra\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T06:56:11.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ServiceCollectionExtensions.cs",
+              "DocumentMoniker": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.Api\\ServiceCollectionExtensions.cs",
+              "RelativeDocumentMoniker": "DSR.BK.Api\\ServiceCollectionExtensions.cs",
+              "ToolTip": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.Api\\ServiceCollectionExtensions.cs",
+              "RelativeToolTip": "DSR.BK.Api\\ServiceCollectionExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T07:12:41.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.App\\DTOs\\UserDto.cs",
+              "RelativeDocumentMoniker": "DSR.BK.App\\DTOs\\UserDto.cs",
+              "ToolTip": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.App\\DTOs\\UserDto.cs",
+              "RelativeToolTip": "DSR.BK.App\\DTOs\\UserDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T07:08:48.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "DSR.BK.Domain\\Entities\\User.cs",
+              "ToolTip": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "DSR.BK.Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwA4AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T06:59:07.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IAppRepository.cs",
+              "DocumentMoniker": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.App\\Interfaces\\IAppRepository.cs",
+              "RelativeDocumentMoniker": "DSR.BK.App\\Interfaces\\IAppRepository.cs",
+              "ToolTip": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.App\\Interfaces\\IAppRepository.cs",
+              "RelativeToolTip": "DSR.BK.App\\Interfaces\\IAppRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T07:14:13.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.Infra\\Repos\\UserRepository.cs",
+              "RelativeDocumentMoniker": "DSR.BK.Infra\\Repos\\UserRepository.cs",
+              "ToolTip": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.Infra\\Repos\\UserRepository.cs",
+              "RelativeToolTip": "DSR.BK.Infra\\Repos\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T07:15:20.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.App\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "DSR.BK.App\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.App\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "DSR.BK.App\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T07:22:42.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.App\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "DSR.BK.App\\Interfaces\\IUserService.cs",
+              "ToolTip": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.App\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "DSR.BK.App\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T07:32:11.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AppRepository.cs",
+              "DocumentMoniker": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.Infra\\Repos\\AppRepository.cs",
+              "RelativeDocumentMoniker": "DSR.BK.Infra\\Repos\\AppRepository.cs",
+              "ToolTip": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.Infra\\Repos\\AppRepository.cs",
+              "RelativeToolTip": "DSR.BK.Infra\\Repos\\AppRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T07:26:00.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserType.cs",
+              "DocumentMoniker": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.Domain\\Entities\\UserType.cs",
+              "RelativeDocumentMoniker": "DSR.BK.Domain\\Entities\\UserType.cs",
+              "ToolTip": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.Domain\\Entities\\UserType.cs",
+              "RelativeToolTip": "DSR.BK.Domain\\Entities\\UserType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T07:01:43.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.Api\\Models\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "DSR.BK.Api\\Models\\ApiResponse.cs",
+              "ToolTip": "E:\\Projects\\Book Keeper\\bookeeper_api\\DSR.BK.Api\\Models\\ApiResponse.cs",
+              "RelativeToolTip": "DSR.BK.Api\\Models\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T06:46:21.829Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

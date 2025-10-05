@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "DSR.BK.App/1.0.0": {
+        "dependencies": {
+          "DSR.BK.Domain": "1.0.0"
+        },
+        "runtime": {
+          "DSR.BK.App.dll": {}
+        }
+      },
+      "DSR.BK.Domain/1.0.0": {
+        "runtime": {
+          "DSR.BK.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DSR.BK.App/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "DSR.BK.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,17 @@
+E:\Projects\Book Keeper\bookeeper_api\DSR.BK.Infra\bin\Debug\net8.0\DSR.BK.Infra.deps.json
+E:\Projects\Book Keeper\bookeeper_api\DSR.BK.Infra\bin\Debug\net8.0\DSR.BK.Infra.dll
+E:\Projects\Book Keeper\bookeeper_api\DSR.BK.Infra\bin\Debug\net8.0\DSR.BK.Infra.pdb
+E:\Projects\Book Keeper\bookeeper_api\DSR.BK.Infra\bin\Debug\net8.0\DSR.BK.App.dll
+E:\Projects\Book Keeper\bookeeper_api\DSR.BK.Infra\bin\Debug\net8.0\DSR.BK.Domain.dll
+E:\Projects\Book Keeper\bookeeper_api\DSR.BK.Infra\bin\Debug\net8.0\DSR.BK.App.pdb
+E:\Projects\Book Keeper\bookeeper_api\DSR.BK.Infra\bin\Debug\net8.0\DSR.BK.Domain.pdb
+E:\Projects\Book Keeper\bookeeper_api\DSR.BK.Infra\obj\Debug\net8.0\DSR.BK.Infra.csproj.AssemblyReference.cache
+E:\Projects\Book Keeper\bookeeper_api\DSR.BK.Infra\obj\Debug\net8.0\DSR.BK.Infra.GeneratedMSBuildEditorConfig.editorconfig
+E:\Projects\Book Keeper\bookeeper_api\DSR.BK.Infra\obj\Debug\net8.0\DSR.BK.Infra.AssemblyInfoInputs.cache
+E:\Projects\Book Keeper\bookeeper_api\DSR.BK.Infra\obj\Debug\net8.0\DSR.BK.Infra.AssemblyInfo.cs
+E:\Projects\Book Keeper\bookeeper_api\DSR.BK.Infra\obj\Debug\net8.0\DSR.BK.Infra.csproj.CoreCompileInputs.cache
+E:\Projects\Book Keeper\bookeeper_api\DSR.BK.Infra\obj\Debug\net8.0\DSR.BK.I.858B9A1A.Up2Date
+E:\Projects\Book Keeper\bookeeper_api\DSR.BK.Infra\obj\Debug\net8.0\DSR.BK.Infra.dll
+E:\Projects\Book Keeper\bookeeper_api\DSR.BK.Infra\obj\Debug\net8.0\refint\DSR.BK.Infra.dll
+E:\Projects\Book Keeper\bookeeper_api\DSR.BK.Infra\obj\Debug\net8.0\DSR.BK.Infra.pdb
+E:\Projects\Book Keeper\bookeeper_api\DSR.BK.Infra\obj\Debug\net8.0\ref\DSR.BK.Infra.dll

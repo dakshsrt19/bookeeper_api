@@ -1,0 +1,11 @@
+E:\Projects\Book Keeper\bookeeper_api\DSR.BK.Domain\bin\Debug\net8.0\DSR.BK.Domain.deps.json
+E:\Projects\Book Keeper\bookeeper_api\DSR.BK.Domain\bin\Debug\net8.0\DSR.BK.Domain.dll
+E:\Projects\Book Keeper\bookeeper_api\DSR.BK.Domain\bin\Debug\net8.0\DSR.BK.Domain.pdb
+E:\Projects\Book Keeper\bookeeper_api\DSR.BK.Domain\obj\Debug\net8.0\DSR.BK.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\Projects\Book Keeper\bookeeper_api\DSR.BK.Domain\obj\Debug\net8.0\DSR.BK.Domain.AssemblyInfoInputs.cache
+E:\Projects\Book Keeper\bookeeper_api\DSR.BK.Domain\obj\Debug\net8.0\DSR.BK.Domain.AssemblyInfo.cs
+E:\Projects\Book Keeper\bookeeper_api\DSR.BK.Domain\obj\Debug\net8.0\DSR.BK.Domain.csproj.CoreCompileInputs.cache
+E:\Projects\Book Keeper\bookeeper_api\DSR.BK.Domain\obj\Debug\net8.0\DSR.BK.Domain.dll
+E:\Projects\Book Keeper\bookeeper_api\DSR.BK.Domain\obj\Debug\net8.0\refint\DSR.BK.Domain.dll
+E:\Projects\Book Keeper\bookeeper_api\DSR.BK.Domain\obj\Debug\net8.0\DSR.BK.Domain.pdb
+E:\Projects\Book Keeper\bookeeper_api\DSR.BK.Domain\obj\Debug\net8.0\ref\DSR.BK.Domain.dll
